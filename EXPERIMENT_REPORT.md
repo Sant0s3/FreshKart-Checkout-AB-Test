@@ -1,0 +1,5 @@
+conversion_rates.png
+daily_pvalues.png
+order_value_distribution.png
+page_load_times.png
+refund_rates.png
